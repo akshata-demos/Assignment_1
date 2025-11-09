@@ -1,0 +1,14 @@
+/* Sample log.xml file */
+{
+  "timestamp": 1593026958792,
+  "message": "{\"item_id\":\"39\",\"product_category\":\"Office\",\"price\":\"78\",\"quantity\":\"1\", \"order_date\":\"2020-10-11\",\"state\":\"AL\",\"shipping_type\":\"3-Day\",\"referral\":\"Repeat Customer\"}",
+  "kubernetes": {
+    "container_name": "my-app",
+    "namespace_name": "default",
+    "pod_name": "my-app-pod-xyz",
+    "pod_id": "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6",
+    "host": "ip-10-0-0-1.ec2.internal"
+  },
+  "log_stream": "my-app-log-stream",
+  "log_group": "/aws/containerinsights/my-cluster-name/application"
+}
