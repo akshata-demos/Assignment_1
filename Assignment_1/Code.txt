@@ -2,5 +2,7 @@ class Sample {
 
 public static void main(String args[]) {
 
-	System.out.println("Sample print statement executing....");
+	System.out.println("Sample print statement 1 executing....");
+	System.out.println("Sample print statement 2 executing....");
+
 }
